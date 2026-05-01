@@ -1,0 +1,20 @@
+
+======================================================================
+DATA QUALITY VALIDATION REPORT
+======================================================================
+
+Dataset Size:
+  Total records: 18502
+  Total hands: 8911
+  Total players: 22
+
+Validation Results:
+  [PASS] Pot Monotonicity
+  [PASS] Street Transitions
+  [WARN] Action Integrity
+  [PASS] Strata Coverage
+
+Overall: 3/4 checks passed
+
+Conclusion: Data quality has issues - review before feature engineering
+======================================================================

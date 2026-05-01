@@ -1,0 +1,12 @@
+JOINT DISTRIBUTION ANALYSIS
+Total post-flop records analyzed: 7639
+
+Weak Hand (<0.3 strength) frequency by bet size:
+bet_bin
+Small      0.456437
+Medium     0.475602
+Pot        0.415296
+Over       0.360221
+Extreme    0.305085
+
+Correlation (Strength vs Rel Bet Size): 0.08136453554597142

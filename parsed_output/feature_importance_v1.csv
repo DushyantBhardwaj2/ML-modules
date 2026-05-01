@@ -1,0 +1,10 @@
+feature,importance
+street,0.7602338
+rel_bet_size,0.12881792
+dryness,0.043938253
+bet_spike,0.03305222
+prev_action_bet_size,0.012903786
+range_miss,0.011516917
+is_monotonic,0.008528378
+vpip,0.0006533457
+pfr,0.00035543035

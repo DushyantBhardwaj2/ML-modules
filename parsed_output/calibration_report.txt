@@ -1,0 +1,7 @@
+PHASE 4: CALIBRATION REPORT
+Validation records: 7639
+Best Threshold: 0.4
+Precision: 0.503
+Recall: 0.845
+F1-Score: 0.631
+PR-AUC: 0.562

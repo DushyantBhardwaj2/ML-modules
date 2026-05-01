@@ -1,0 +1,34 @@
+
+======================================================================
+BATCH PARSING REPORT
+======================================================================
+
+Timing:
+  Total elapsed: 5.00 seconds
+  Average per file: 0.020 seconds
+
+File Statistics:
+  Total files in sample: 252
+  Successfully parsed: 252
+  Failed: 0
+  Success rate: 100.0%
+
+Data Statistics:
+  Total hands parsed: 97
+  Total action records: 189
+  Average records per hand: 1.95
+
+Distribution:
+  Streets: {1: 132, 2: 40, 3: 17}
+  Showdown hands: 0 (0.0%)
+
+Validation Results:
+  [PASS] Columns Present
+  [PASS] No Nulls
+  [PASS] Correct Types
+  [PASS] Valid Streets
+  [PASS] Positive Bets
+  [PASS] Valid Pots
+  [PASS] Showdown Consistency
+
+======================================================================

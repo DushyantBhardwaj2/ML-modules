@@ -1,0 +1,38 @@
+DATA SUMMARY
+======================================================================
+
+Shape: (189, 8)
+
+Columns:
+  player_id: object
+  street: int32
+  pot_before: float64
+  bet_amount: float64
+  board_cards: object
+  hand_id: object
+  is_showdown: bool
+  hole_cards: object
+
+First rows:
+  player_id  street  pot_before  bet_amount               board_cards     hand_id  is_showdown hole_cards
+0  Pluribus       1         0.0       200.0        [[5s], [7s], [Qd]]   17_000000        False         []
+1  Pluribus       2       200.0       300.0  [[5s], [7s], [Qd], [5c]]   17_000000        False         []
+2    MrBlue       1         0.0       200.0        [[8d], [Qs], [Kc]]   12_000000        False         []
+3    MrBlue       1         0.0       700.0        [[Qs], [4h], [3d]]   60_000000        False         []
+4  Pluribus       1         0.0       550.0        [[Qh], [Td], [Ad]]   40_000000        False         []
+5    MrPink       1         0.0       500.0        [[2s], [9h], [5s]]  122_000000        False         []
+6  Pluribus       1         0.0       500.0        [[5d], [6h], [Ah]]  154_000000        False         []
+7  Pluribus       2       500.0       750.0  [[5d], [6h], [Ah], [8c]]  154_000000        False         []
+8    MrBlue       1         0.0       550.0        [[6s], [Kh], [Th]]   30_000000        False         []
+9  Pluribus       1         0.0       550.0        [[Ts], [Qh], [Jd]]  142_000000        False         []
+
+Descriptive Statistics:
+           street   pot_before   bet_amount
+count  189.000000   189.000000   189.000000
+mean     1.391534   295.285714   768.603175
+std      0.648347   762.633604   625.865491
+min      1.000000     0.000000   200.000000
+25%      1.000000     0.000000   500.000000
+50%      1.000000     0.000000   550.000000
+75%      2.000000   450.000000   725.000000
+max      3.000000  5849.000000  3975.000000

@@ -1,0 +1,7 @@
+FULL DATASET PARSING REPORT
+Execution time: 18.8s
+Files discovered: 10088
+Successfully parsed: 10088
+Failed files: 0
+Total records: 18502
+Total hands: 8911
